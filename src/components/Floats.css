@@ -1,0 +1,12 @@
+.floats{position:fixed;bottom:28px;right:28px;z-index:100;display:flex;flex-direction:column;gap:10px;align-items:flex-end;}
+.fb-call{display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;padding:12px 20px;border-radius:50px;font-size:12px;font-weight:800;text-decoration:none;box-shadow:var(--glow);transition:all 0.3s;}
+.fb-call:hover{transform:translateY(-2px);}
+.fb-wa{display:flex;align-items:center;gap:8px;background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;padding:12px 20px;border-radius:50px;font-size:12px;font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(37,211,102,0.3);transition:all 0.3s;}
+.fb-wa:hover{transform:translateY(-2px);}
+.cart-float{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);z-index:100;background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;border:none;padding:14px 28px;border-radius:50px;font-size:14px;font-weight:800;cursor:pointer;font-family:var(--font-b);box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:8px;transition:all 0.3s;animation:cartBounce 2s ease-in-out infinite;}
+@keyframes cartBounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-4px)}}
+.cart-float:hover{box-shadow:var(--glow);}
+.cf-count{background:#fff;color:var(--green);width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;}
+.btt{position:fixed;top:50%;right:28px;z-index:99;width:40px;height:40px;border-radius:50%;background:#fff;border:1.5px solid var(--border);cursor:pointer;font-size:16px;color:var(--green);box-shadow:var(--shadow);transition:all 0.2s;}
+.btt:hover{background:var(--green-light);}
+@media(max-width:768px){.fb-call{display:none;}}

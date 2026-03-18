@@ -1,0 +1,11 @@
+.ticker{background:var(--ink);border-top:1px solid rgba(255,255,255,0.05);padding:0;overflow:hidden;display:flex;align-items:stretch;}
+.ticker-label{background:linear-gradient(135deg,var(--green),var(--green2));padding:11px 20px;font-size:10px;font-weight:800;color:#fff;letter-spacing:2px;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;flex-shrink:0;}
+.ticker-track{overflow:hidden;flex:1;position:relative;}
+.ticker-track::before,.ticker-track::after{content:'';position:absolute;top:0;bottom:0;width:60px;z-index:2;}
+.ticker-track::before{left:0;background:linear-gradient(90deg,var(--ink),transparent);}
+.ticker-track::after{right:0;background:linear-gradient(-90deg,var(--ink),transparent);}
+.tw{display:flex;animation:tick 32s linear infinite;white-space:nowrap;padding:11px 0;}
+.ti{display:inline-flex;align-items:center;gap:8px;padding:0 24px;font-size:11px;font-weight:500;color:rgba(255,255,255,0.55);letter-spacing:0.3px;}
+.ti strong{color:var(--green2);}
+.td{width:3px;height:3px;border-radius:50%;background:rgba(255,255,255,0.2);}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}

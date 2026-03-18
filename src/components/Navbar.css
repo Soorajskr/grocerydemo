@@ -1,0 +1,37 @@
+.topbar{background:var(--green);padding:8px 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;}
+.tb-l{display:flex;align-items:center;gap:16px;font-size:11px;color:rgba(255,255,255,0.9);flex-wrap:wrap;}
+.tb-r .tb-free{font-size:11px;font-weight:700;color:#fff;background:rgba(255,255,255,0.15);padding:4px 12px;border-radius:20px;}
+nav{position:sticky;top:0;z-index:200;background:rgba(255,255,255,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 5%;height:70px;display:flex;align-items:center;gap:16px;transition:all 0.3s;box-shadow:0 2px 12px rgba(27,122,62,0.08);}
+nav.scrolled{box-shadow:0 4px 24px rgba(27,122,62,0.12);}
+.nav-brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex-shrink:0;}
+.nav-logo{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--green),var(--green2));display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 12px rgba(27,122,62,0.2);}
+.nav-name{font-family:var(--font-d);font-size:17px;font-weight:800;color:var(--ink);}
+.nav-sub{font-size:9px;color:var(--muted);letter-spacing:0.5px;text-transform:uppercase;}
+.nav-search-wrap{flex:1;max-width:400px;position:relative;}
+.nav-search{position:relative;}
+.si{position:absolute;left:13px;top:50%;transform:translateY(-50%);font-size:14px;}
+.nav-search input{width:100%;padding:10px 14px 10px 38px;background:var(--bg2);border:1.5px solid var(--border);border-radius:50px;font-family:var(--font-b);font-size:13px;color:var(--ink);outline:none;transition:all 0.2s;}
+.nav-search input:focus{border-color:var(--green);background:#fff;}
+.nav-search input::placeholder{color:var(--muted);}
+.search-drop{position:absolute;top:calc(100% + 6px);left:0;right:0;background:#fff;border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-lg);z-index:300;}
+.sr-item{display:flex;align-items:center;gap:12px;padding:11px 14px;cursor:pointer;transition:background 0.2s;font-size:13px;}
+.sr-item:hover{background:var(--green-pale);}
+.sr-item > span{font-size:22px;}
+.sr-name{font-weight:600;color:var(--ink);}
+.sr-cat{font-size:11px;color:var(--muted);}
+.sr-price{margin-left:auto;font-weight:700;color:var(--green);font-size:13px;white-space:nowrap;}
+.sr-add{background:var(--green-light);color:var(--green);font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px;margin-left:6px;white-space:nowrap;}
+.nav-links{display:flex;gap:22px;}
+.nav-links button{background:none;border:none;font-size:13px;font-weight:500;color:var(--ink2);cursor:pointer;font-family:var(--font-b);transition:color 0.2s;padding:0;}
+.nav-links button:hover{color:var(--green);}
+.cart-btn{display:flex;align-items:center;gap:8px;background:var(--green-light);border:1.5px solid var(--border2);color:var(--green);padding:9px 18px;border-radius:50px;font-size:13px;font-weight:700;cursor:pointer;font-family:var(--font-b);transition:all 0.2s;position:relative;white-space:nowrap;}
+.cart-btn:hover{background:var(--green);color:#fff;}
+.cart-count{background:var(--orange);color:#fff;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;}
+.nav-cta{background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;padding:10px 20px;border-radius:50px;font-size:12px;font-weight:800;text-decoration:none;transition:all 0.3s;white-space:nowrap;letter-spacing:0.3px;}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:var(--glow);}
+.ham{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px;}
+.ham span{width:22px;height:2px;background:var(--ink);display:block;border-radius:2px;}
+.mob-menu{position:fixed;inset:0;z-index:199;background:#fff;padding:90px 5% 40px;display:flex;flex-direction:column;}
+.mob-menu button,.mob-menu a{font-family:var(--font-d);font-size:26px;font-weight:700;color:var(--ink);text-decoration:none;padding:14px 0;border:none;border-bottom:1px solid var(--border);background:none;cursor:pointer;text-align:left;transition:all 0.2s;}
+.mob-menu button:hover,.mob-menu a:hover{color:var(--green);padding-left:10px;}
+@media(max-width:768px){.nav-links{display:none;}.nav-cta{display:none;}.ham{display:flex;}.nav-search-wrap{display:none;}.topbar{display:none;}}

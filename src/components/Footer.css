@@ -1,0 +1,17 @@
+footer{background:var(--ink);padding:56px 5% 28px;border-top:3px solid var(--green);}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,0.07);margin-bottom:24px;}
+.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:14px;}
+.foot-logo{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--green),var(--green2));display:flex;align-items:center;justify-content:center;font-size:18px;}
+.foot-brand span{font-family:var(--font-d);font-size:17px;font-weight:800;color:#fff;}
+.foot-desc{font-size:13px;color:rgba(255,255,255,0.35);line-height:1.85;max-width:260px;font-weight:300;margin-bottom:16px;}
+.foot-phones{display:flex;flex-direction:column;gap:8px;}
+.foot-phones a{font-size:13px;font-weight:700;color:var(--green2);text-decoration:none;transition:color 0.2s;}
+.foot-phones a:hover{color:#fff;}
+.foot-col h4{font-size:9px;font-weight:700;color:rgba(255,255,255,0.35);letter-spacing:2.5px;text-transform:uppercase;margin-bottom:16px;}
+.foot-col a{display:block;font-size:12px;color:rgba(255,255,255,0.3);text-decoration:none;margin-bottom:9px;transition:all 0.2s;font-weight:300;}
+.foot-col a:hover{color:var(--green2);padding-left:4px;}
+.foot-bottom{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:11px;color:rgba(255,255,255,0.25);}
+.foot-bottom strong{color:rgba(255,255,255,0.5);}
+.foot-credit{color:var(--green2);opacity:0.6;}
+@media(max-width:1024px){.foot-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:768px){.foot-grid{grid-template-columns:1fr;gap:24px;}}
