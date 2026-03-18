@@ -27,7 +27,7 @@
 .ci-emoji{font-size:28px;flex-shrink:0;}
 .ci-info{flex:1;min-width:0;}
 .ci-name{font-size:13px;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.ci-price{font-size:11px;color:var(--muted);margin-top:1px;}
+.ci-qty-label{font-size:11px;color:var(--green);margin-top:1px;font-weight:600;}
 .ci-qty{display:flex;align-items:center;gap:6px;}
 .qb.sm{width:26px;height:26px;border-radius:50%;border:none;background:var(--green);color:#fff;font-size:14px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;}
 .qb.sm:hover{background:var(--green2);}

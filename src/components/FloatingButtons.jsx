@@ -19,7 +19,7 @@ export function FloatingButtons({ phone }) {
       </div>
       {totalItems > 0 && (
         <button className="cart-float" onClick={() => setCartOpen(true)}>
-          🛒 <span className="cf-count">{totalItems}</span> View Cart — ₹{totalItems}+
+          🛒 <span className="cf-count">{totalItems}</span> View Cart · ₹{totalPrice}
         </button>
       )}
       {showBtt && <button className="btt" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>↑</button>}

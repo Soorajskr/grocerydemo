@@ -3,7 +3,7 @@ import { useCart } from '../context/CartContext'
 import './CartDrawer.css'
 
 export default function CartDrawer({ settings }) {
-  const { cart, cartOpen, setCartOpen, updateQty, removeFromCart, clearCart, totalItems, totalPrice, buildWhatsAppMsg } = useCart()
+  const { cart, cartOpen, setCartOpen, updateCount, removeFromCart, clearCart, totalItems, totalPrice, buildWhatsAppMsg } = useCart()
   const [step, setStep] = useState('cart') // 'cart' | 'checkout'
   const nameRef = useRef(); const phoneRef = useRef(); const addrRef = useRef()
   const PHONE = settings.phone || '9742481884'
@@ -60,19 +60,19 @@ export default function CartDrawer({ settings }) {
             {/* Items */}
             <div className="cart-items">
               {cart.map(item => (
-                <div key={item.id} className="ci-row">
+                <div key={item.cartKey} className="ci-row">
                   <span className="ci-emoji">{item.image || '📦'}</span>
                   <div className="ci-info">
                     <div className="ci-name">{item.name}</div>
-                    <div className="ci-price">₹{item.price}/{item.unit}</div>
+                    <div className="ci-qty-label">{item.selectedQty} · ₹{item.linePrice} each</div>
                   </div>
                   <div className="ci-qty">
-                    <button className="qb sm" onClick={() => updateQty(item.id, item.qty - 1)}>−</button>
-                    <span className="qn sm">{item.qty}</span>
-                    <button className="qb sm" onClick={() => updateQty(item.id, item.qty + 1)}>+</button>
+                    <button className="qb sm" onClick={() => updateCount(item.cartKey, item.count - 1)}>−</button>
+                    <span className="qn sm">{item.count}</span>
+                    <button className="qb sm" onClick={() => updateCount(item.cartKey, item.count + 1)}>+</button>
                   </div>
-                  <div className="ci-total">₹{item.price * item.qty}</div>
-                  <button className="ci-del" onClick={() => removeFromCart(item.id)}>🗑️</button>
+                  <div className="ci-total">₹{item.totalPrice}</div>
+                  <button className="ci-del" onClick={() => removeFromCart(item.cartKey)}>🗑️</button>
                 </div>
               ))}
             </div>
