@@ -8,13 +8,13 @@ import { getFirestore, collection, getDocs, onSnapshot, doc, setDoc, deleteDoc, 
 import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from 'firebase/auth'
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
-}
+  apiKey: "AIzaSyD47iaoqPPcz3w4cp2pXAeJGRaiWRP-OHw",
+  authDomain: "freshmart-grocery-64af3.firebaseapp.com",
+  projectId: "freshmart-grocery-64af3",
+  storageBucket: "freshmart-grocery-64af3.firebasestorage.app",
+  messagingSenderId: "254850032836",
+  appId: "1:254850032836:web:85a33fd0bd85d955f15591"
+};
 
 const app = initializeApp(firebaseConfig)
 export const db = getFirestore(app)
